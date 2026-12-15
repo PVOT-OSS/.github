@@ -2,7 +2,7 @@
 
 The apps you use every day, rebuilt in the open, with one design and no Google services inside.
 
-### → [pvot-oss.github.io](https://pvot-oss.github.io)
+### [pvot-oss.github.io](https://pvot-oss.github.io)
 
 **Use Pvot:** [Apps](https://pvot-oss.github.io/apps/) · [Try it in your browser](https://pvot-oss.github.io/try/)
 
