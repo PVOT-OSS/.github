@@ -1,38 +1,13 @@
-# PVOT OSS
+# Pvot
 
-**PVOT OSS** is an open-source Android platform initiative focused on building a modern AOSP-based ecosystem respecting privacy with first-party system applications and a shared design system.
+The apps you use every day, rebuilt in the open, with one design and no Google services inside.
 
-We maintain an AOSP fork alongside a growing collection of system apps, libraries, and platform components designed to work seamlessly together.
+### → [pvot-oss.github.io](https://pvot-oss.github.io)
 
----
+**Use Pvot:** [Apps](https://pvot-oss.github.io/apps/) · [Try it in your browser](https://pvot-oss.github.io/try/) · [News](https://pvot-oss.github.io/news/) ([feed](https://pvot-oss.github.io/feed.xml))
 
-## Contributing
+**Build with it:** [PvotLib](https://pvot-oss.github.io/pvotlib/) · [Veya](https://pvot-oss.github.io/veya/) · [Pvot Cloud](https://pvot-oss.github.io/cloud/)
 
-We welcome contributions from developers, designers, and testers.
+**Contribute:** [Where to start](https://pvot-oss.github.io/contribute/) · [Project ideas](https://pvot-oss.github.io/contribute/ideas/) · [Contributing guide](https://pvot-oss.github.io/contribute/guide/) · [Code of conduct](https://pvot-oss.github.io/contribute/conduct/) · [For maintainers](https://pvot-oss.github.io/contribute/maintainers/)
 
-You can help by:
-- Improving existing apps
-- Fixing bugs or performance issues
-- Enhancing UI/UX via PvotLib
-- Reviewing code or documentation
-
-Please check individual repositories for contribution guidelines.
-
----
-
-## Contact
-
-PVOT OSS is developed and published by **Prauga**.
-
-- **Email:** [developer@prauga.com](mailto:developer@prauga.com)
-- **Website:** https://prauga.com
-
-For bugs and feature requests, please open an issue in the relevant repository.
-
----
-
-## Community
-
-Join the PVOT OSS community on Telegram:
-
-- **Telegram:** https://t.me/pvot_os
+**Talk to us:** [Report an issue](https://github.com/PVOT-OSS/public-issues) · [Telegram](https://t.me/Pvot_OS) · [contact@pvot.tech](mailto:contact@pvot.tech) · [Security](https://pvot-oss.github.io/security/)
